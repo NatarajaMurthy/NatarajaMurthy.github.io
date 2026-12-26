@@ -1,5 +1,5 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" data-theme="dark">
 
 <head>
     <meta charset="UTF-8">
@@ -11,194 +11,24 @@
 
     <link rel="icon" type="image/png" href="../mft_logo.png">
     <link rel="apple-touch-icon" href="../mft_logo.png">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="../language-picker.css">
-
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            background: linear-gradient(135deg, #0f1419 0%, #1a1f2e 100%);
-            color: #bdc3c7;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-        }
-
-        nav {
-            background: linear-gradient(90deg, #f8fafc 0%, #d4d4d8 100%);
-            box-shadow: 0 4px 15px rgba(248, 250, 252, 0.3);
-            padding: 1rem 0;
-        }
-
-        nav .navbar-brand {
-            font-weight: 700;
-            font-size: 1.5rem;
-            color: white !important;
-        }
-
-        nav .navbar-brand i {
-            margin-right: 0.5rem;
-        }
-
-        .header-section {
-            padding: 40px 20px;
-            text-align: center;
-            background: linear-gradient(135deg, rgba(248, 250, 252, 0.1) 0%, rgba(212, 212, 212, 0.05) 100%);
-            border-bottom: 2px solid rgba(248, 250, 252, 0.3);
-        }
-
-        .header-section h1 {
-            font-size: 2.2rem;
-            font-weight: 700;
-            margin-bottom: 0.5rem;
-            color: #f8fafc;
-        }
-
-        .header-section i {
-            font-size: 2.5rem;
-            color: #f8fafc;
-            margin-right: 0.5rem;
-        }
-
-        .main-container {
-            flex: 1;
-            padding: 50px 20px;
-            max-width: 900px;
-            margin: 0 auto;
-            width: 100%;
-        }
-
-        h1, h2, h3 {
-            color: #f8fafc;
-            font-weight: 600;
-        }
-
-        h1 {
-            margin-bottom: 1rem;
-        }
-
-        h3 {
-            margin-top: 2rem;
-            margin-bottom: 1rem;
-            font-size: 1.2rem;
-        }
-
-        .policy-section {
-            background: linear-gradient(135deg, #1e2936 0%, #0f1419 100%);
-            border-left: 4px solid #f8fafc;
-            padding: 1.5rem;
-            margin-bottom: 1.5rem;
-            border-radius: 8px;
-            border: 1px solid rgba(248, 250, 252, 0.3);
-        }
-
-        ul, ol {
-            margin-left: 1.5rem;
-            margin-bottom: 1rem;
-        }
-
-        li {
-            margin-bottom: 0.5rem;
-            line-height: 1.8;
-        }
-
-        p {
-            line-height: 1.8;
-            margin-bottom: 1rem;
-        }
-
-        strong {
-            color: #f8fafc;
-        }
-
-        a {
-            color: #f8fafc;
-            text-decoration: none;
-            transition: color 0.3s ease;
-        }
-
-        a:hover {
-            color: #ffffff;
-        }
-
-        .last-updated {
-            color: #95a5a6;
-            font-style: italic;
-            margin-bottom: 2rem;
-        }
-
-        .back-link {
-            display: inline-block;
-            margin: 2rem 0;
-            padding: 0.75rem 1.5rem;
-            background: rgba(248, 250, 252, 0.2);
-            border: 1px solid rgba(248, 250, 252, 0.5);
-            border-radius: 8px;
-            transition: all 0.3s ease;
-            color: #f8fafc;
-        }
-
-        .back-link:hover {
-            background: rgba(248, 250, 252, 0.4);
-            border-color: #f8fafc;
-            color: #ffffff;
-        }
-
-        footer {
-            background: rgba(15, 20, 25, 0.8);
-            border-top: 1px solid rgba(248, 250, 252, 0.3);
-            text-align: center;
-            padding: 2rem;
-            color: #bdc3c7;
-            margin-top: auto;
-        }
-
-        @media (max-width: 768px) {
-            .header-section h1 {
-                font-size: 1.8rem;
-            }
-        }
-    </style>
-</head>
+    <link rel="stylesheet" href="../page-shell.css"><link rel="canonical" href="https://natarajamurthy.github.io/projects/money-flow-tracker/privacy-policy/"></head>
 
 <body>
     <a class="skip-link" href="#main-content" data-i18n="nav.skip">Skip to content</a>
 
-    <header>
-        <nav class="navbar navbar-expand-lg navbar-dark">
-            <div class="container-fluid">
-                <a class="navbar-brand" href="../">
-                    <i class="fas fa-money-bill-wave"></i><span data-i18n="nav.brand">Money Flow Tracker</span>
-                </a>
-                <div class="language-picker">
-                    <i class="fas fa-globe language-picker__icon" aria-hidden="true"></i>
-                    <label for="mft-lang-select" class="visually-hidden">Choose language</label>
-                    <select id="mft-lang-select" class="language-picker__select" aria-label="Choose language">
-                        <option>Language</option>
-                    </select>
-                    <span id="mft-lang-status" class="visually-hidden" role="status" aria-live="polite"></span>
-                </div>
-            </div>
-        </nav>
-
+    <nav class="top-nav" aria-label="Main navigation"><div class="container-fluid"><a class="navbar-brand" href="../"><img src="../mft_logo.png" width="38" height="38" alt=""><span data-i18n="nav.brand">Money Flow Tracker</span></a><div class="resource-nav"><a href="../user-guide/" data-i18n="cards.userGuide.title">User Guide</a><a href="../support/" data-i18n="cards.support.title">Support</a><a href="../contact/" data-i18n="cards.contact.title">Contact Us</a></div><div class="language-picker"><i class="fas fa-globe language-picker__icon" aria-hidden="true"></i><label for="mft-lang-select" class="visually-hidden">Choose language</label><select id="mft-lang-select" class="language-picker__select" aria-label="Choose language"><option>English</option></select><span id="mft-lang-status" class="visually-hidden" role="status" aria-live="polite"></span></div></div></nav><header>
         <div class="header-section">
-            <h1><i class="fas fa-shield-alt"></i><span data-i18n="cards.privacy.title">Privacy Policy</span></h1>
+            <div class="header-inner"><div class="breadcrumb"><a href="../" data-i18n="nav.brand">Money Flow Tracker</a><span aria-hidden="true">›</span><span data-i18n="cards.privacy.title">Privacy Policy</span></div><h1><i class="fas fa-shield-alt"></i><span data-i18n="cards.privacy.title">Privacy Policy</span></h1>
             <p data-i18n="pages.privacy.subtitle">We take your privacy seriously</p>
-        </div>
+        </div></div>
     </header>
 
     <main class="main-container" id="main-content" tabindex="-1">
 
         <p class="last-updated"><strong data-i18n="pages.privacy.lastUpdated">Last Updated:</strong> <span data-i18n="pages.privacy.date">August 29, 2026</span></p>
 
-        <div class="policy-section">
+        <details class="page-toc" open><summary lang="en">On this page</summary><ul><li><a href="#information-we-collect" data-i18n="pages.privacy.collectTitle">Information We Collect</a></li><li><a href="#sms-based-transaction-detection" data-i18n="pages.privacy.smsTitle">SMS-Based Transaction Detection</a></li><li><a href="#how-we-use-information" data-i18n="pages.privacy.useTitle">How We Use Information</a></li><li><a href="#where-information-is-stored" data-i18n="pages.privacy.storageTitle">Where Information Is Stored</a></li><li><a href="#third-party-services" data-i18n="pages.privacy.thirdPartyTitle">Third-Party Services</a></li><li><a href="#advertising-and-consent" data-i18n="pages.privacy.adsTitle">Advertising and Consent</a></li><li><a href="#data-security" data-i18n="pages.privacy.securityTitle">Data Security</a></li><li><a href="#data-retention" data-i18n="pages.privacy.retentionTitle">Data Retention</a></li><li><a href="#children-s-privacy" data-i18n="pages.privacy.childrenTitle">Children's Privacy</a></li><li><a href="#your-rights" data-i18n="pages.privacy.rightsTitle">Your Rights</a></li><li><a href="#changes-to-this-privacy-policy" data-i18n="pages.privacy.changesTitle">Changes to This Privacy Policy</a></li><li><a href="#contact-us" data-i18n="pages.privacy.contactTitle">Contact Us</a></li></ul></details><div class="policy-section">
             <p data-i18n="pages.privacy.intro">
                 Money Flow Tracker ("MFT", "we", "our", or "us") respects your privacy and is committed to protecting your
                 information. This Privacy Policy explains how information is collected, used, and protected when you use the
@@ -206,7 +36,7 @@
             </p>
         </div>
 
-        <h3><i class="fas fa-database"></i> <span data-i18n="pages.privacy.collectTitle">Information We Collect</span></h3>
+        <h3 id="information-we-collect"><i class="fas fa-database"></i> <span data-i18n="pages.privacy.collectTitle">Information We Collect</span></h3>
         <div class="policy-section">
             <p data-i18n="pages.privacy.collectIntro">The application may collect information that you voluntarily provide, including:</p>
             <ul>
@@ -223,12 +53,12 @@
             </ul>
         </div>
 
-        <h3><i class="fas fa-sms"></i> <span data-i18n="pages.privacy.smsTitle">SMS-Based Transaction Detection</span></h3>
+        <h3 id="sms-based-transaction-detection"><i class="fas fa-sms"></i> <span data-i18n="pages.privacy.smsTitle">SMS-Based Transaction Detection</span></h3>
         <div class="policy-section">
             <p data-i18n="pages.privacy.smsText">If you choose to enable SMS-based transaction detection, the app accesses relevant transaction messages only to identify and extract transaction information, such as the amount, merchant or sender, date, and account reference. SMS data is used to provide this feature and is not used for advertising, sold, or shared with advertising partners. You can decline or revoke the SMS permission in your device settings; the SMS-based feature will then stop working.</p>
         </div>
 
-        <h3><i class="fas fa-cogs"></i> <span data-i18n="pages.privacy.useTitle">How We Use Information</span></h3>
+        <h3 id="how-we-use-information"><i class="fas fa-cogs"></i> <span data-i18n="pages.privacy.useTitle">How We Use Information</span></h3>
         <div class="policy-section">
             <ul>
                 <li data-i18n="pages.privacy.useItems.0">Provide application functionality</li>
@@ -239,12 +69,12 @@
             </ul>
         </div>
 
-        <h3><i class="fas fa-mobile-alt"></i> <span data-i18n="pages.privacy.storageTitle">Where Information Is Stored</span></h3>
+        <h3 id="where-information-is-stored"><i class="fas fa-mobile-alt"></i> <span data-i18n="pages.privacy.storageTitle">Where Information Is Stored</span></h3>
         <div class="policy-section">
             <p data-i18n="pages.privacy.storageText">Financial records are primarily stored on your device. If you create an account or enable cloud sync or backup, account and financial data may also be stored using Firebase services so that the selected features can work across devices. Settings and onboarding choices are stored on your device. We do not sell your personal information.</p>
         </div>
 
-        <h3><i class="fas fa-network-wired"></i> <span data-i18n="pages.privacy.thirdPartyTitle">Third-Party Services</span></h3>
+        <h3 id="third-party-services"><i class="fas fa-network-wired"></i> <span data-i18n="pages.privacy.thirdPartyTitle">Third-Party Services</span></h3>
         <div class="policy-section">
             <p data-i18n="pages.privacy.thirdPartyText">
                 The application uses the following third-party services. Their collection and use of data are governed by their own privacy policies.
@@ -258,13 +88,13 @@
             </ul>
         </div>
 
-        <h3><i class="fas fa-ad"></i> <span data-i18n="pages.privacy.adsTitle">Advertising and Consent</span></h3>
+        <h3 id="advertising-and-consent"><i class="fas fa-ad"></i> <span data-i18n="pages.privacy.adsTitle">Advertising and Consent</span></h3>
         <div class="policy-section">
             <p data-i18n="pages.privacy.adsText">We use Google AdMob to show ads. AdMob and its ad partners may process information such as device identifiers, IP address, app interaction, diagnostic information, and approximate location derived from an IP address to deliver and measure ads, prevent fraud, and, where permitted, personalize ads. We do not provide your financial records or SMS content to AdMob for advertising. In the EEA, United Kingdom, and Switzerland, we request the required consent before serving personalized ads. You can review or change your advertising-consent choices in the app where that option is available.</p>
             <p><a href="https://business.safety.google/privacy/" target="_blank" rel="noopener noreferrer" data-i18n="pages.privacy.googleDataLink">Learn how Google uses information from sites and apps that use its services.</a></p>
         </div>
 
-        <h3><i class="fas fa-lock"></i> <span data-i18n="pages.privacy.securityTitle">Data Security</span></h3>
+        <h3 id="data-security"><i class="fas fa-lock"></i> <span data-i18n="pages.privacy.securityTitle">Data Security</span></h3>
         <div class="policy-section">
             <p data-i18n="pages.privacy.securityText">
                 We take reasonable measures to protect user information against unauthorized access, alteration, disclosure,
@@ -273,12 +103,12 @@
             </p>
         </div>
 
-        <h3><i class="fas fa-hourglass-half"></i> <span data-i18n="pages.privacy.retentionTitle">Data Retention</span></h3>
+        <h3 id="data-retention"><i class="fas fa-hourglass-half"></i> <span data-i18n="pages.privacy.retentionTitle">Data Retention</span></h3>
         <div class="policy-section">
             <p data-i18n="pages.privacy.retentionText">User data is retained only as long as necessary to provide application functionality and comply with applicable legal requirements. When a verified account-deletion request is completed, associated account data is permanently deleted within 30 days, except where retention is required for law, security, or fraud prevention.</p>
         </div>
 
-        <h3><i class="fas fa-child"></i> <span data-i18n="pages.privacy.childrenTitle">Children's Privacy</span></h3>
+        <h3 id="children-s-privacy"><i class="fas fa-child"></i> <span data-i18n="pages.privacy.childrenTitle">Children's Privacy</span></h3>
         <div class="policy-section">
             <p data-i18n="pages.privacy.childrenText">
                 Money Flow Tracker is not intended for children under 13 years of age. We do not knowingly collect personal
@@ -286,7 +116,7 @@
             </p>
         </div>
 
-        <h3><i class="fas fa-user-check"></i> <span data-i18n="pages.privacy.rightsTitle">Your Rights</span></h3>
+        <h3 id="your-rights"><i class="fas fa-user-check"></i> <span data-i18n="pages.privacy.rightsTitle">Your Rights</span></h3>
         <div class="policy-section">
             <ul>
                 <li data-i18n="pages.privacy.rightsItems.0">Review your information</li>
@@ -296,7 +126,7 @@
             <p><a href="../delete-account/" data-i18n="pages.privacy.deleteLink">Learn how to request account and data deletion.</a></p>
         </div>
 
-        <h3><i class="fas fa-refresh"></i> <span data-i18n="pages.privacy.changesTitle">Changes to This Privacy Policy</span></h3>
+        <h3 id="changes-to-this-privacy-policy"><i class="fas fa-refresh"></i> <span data-i18n="pages.privacy.changesTitle">Changes to This Privacy Policy</span></h3>
         <div class="policy-section">
             <p data-i18n="pages.privacy.changesText">
                 We may update this Privacy Policy from time to time. Updates will be posted on this page with a revised
@@ -304,7 +134,7 @@
             </p>
         </div>
 
-        <h3><i class="fas fa-comments"></i> <span data-i18n="pages.privacy.contactTitle">Contact Us</span></h3>
+        <h3 id="contact-us"><i class="fas fa-comments"></i> <span data-i18n="pages.privacy.contactTitle">Contact Us</span></h3>
         <div class="policy-section">
             <p data-i18n="pages.privacy.contactText">If you have any questions regarding this Privacy Policy, please contact:</p>
             <p><strong data-i18n="pages.privacy.contactTeam">MFT Privacy Team</strong><br>
@@ -314,10 +144,7 @@
         <a href="../" class="back-link"><i class="fas fa-arrow-left"></i> <span data-i18n="nav.back">Back to Money Flow Tracker</span></a>
 
         <details class="bottom-actions">
-            <summary class="bottom-actions__toggle" aria-label="Show Money Flow Tracker links">
-                <span class="bottom-actions__toggle-icon" aria-hidden="true"></span>
-            </summary>
-            <nav class="bottom-actions__list" aria-label="Money Flow Tracker links">
+            <summary class="bottom-actions__toggle">Money Flow Tracker links</summary><nav class="bottom-actions__list" aria-label="Money Flow Tracker links">
                 <a class="bottom-actions__link" href="https://play.google.com/store/apps/details?id=com.neo.moneyflowtracker" target="_blank" rel="noopener noreferrer" aria-label="Download Money Flow Tracker on Google Play">
                     <i class="fab fa-google-play" aria-hidden="true"></i><span class="visually-hidden" data-i18n="bottomActions.app">App Download</span>
                 </a>
@@ -337,11 +164,8 @@
         </details>
     </main>
 
-    <footer>
-        <span data-i18n="footer">© 2026 Money Flow Tracker | Developed by Nataraja Murthy</span>
-    </footer>
-
-    <script src="../i18n.js"></script>
+    <footer class="resource-footer"><div class="footer-inner"><div class="footer-links" aria-label="Resources"><a href="../">Home</a><a href="../user-guide/" data-i18n="cards.userGuide.title">User Guide</a><a href="../privacy-policy/" data-i18n="cards.privacy.title" aria-current="page">Privacy Policy</a><a href="../terms-and-conditions/" data-i18n="cards.terms.title">Terms &amp; Conditions</a><a href="../contact/" data-i18n="cards.contact.title">Contact Us</a><a href="../support/" data-i18n="cards.support.title">Support</a><a href="../delete-account/" data-i18n="cards.delete.title">Account Deletion</a></div><div class="footer-copy"><span data-i18n="footer">© 2026 Money Flow Tracker | Developed by Nataraja Murthy</span>
+    </div></div></footer><script src="../i18n.js"></script>
 
 </body>
 

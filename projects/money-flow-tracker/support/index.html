@@ -1,5 +1,5 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" data-theme="dark">
 
 <head>
     <meta charset="UTF-8">
@@ -9,227 +9,17 @@
 
     <link rel="icon" type="image/png" href="../mft_logo.png">
     <link rel="apple-touch-icon" href="../mft_logo.png">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="../language-picker.css">
-
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            background: linear-gradient(135deg, #0f1419 0%, #1a1f2e 100%);
-            color: #bdc3c7;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-        }
-
-        nav {
-            background: linear-gradient(90deg, #f8fafc 0%, #d4d4d8 100%);
-            box-shadow: 0 4px 15px rgba(248, 250, 252, 0.3);
-            padding: 1rem 0;
-        }
-
-        nav .navbar-brand {
-            font-weight: 700;
-            font-size: 1.5rem;
-            color: white !important;
-        }
-
-        nav .navbar-brand i {
-            margin-right: 0.5rem;
-        }
-
-        .header-section {
-            padding: 40px 20px;
-            text-align: center;
-            background: linear-gradient(135deg, rgba(248, 250, 252, 0.1) 0%, rgba(212, 212, 212, 0.05) 100%);
-            border-bottom: 2px solid rgba(248, 250, 252, 0.3);
-        }
-
-        .header-section h1 {
-            font-size: 2.2rem;
-            font-weight: 700;
-            margin-bottom: 0.5rem;
-            color: #f8fafc;
-        }
-
-        .header-section i {
-            font-size: 2.5rem;
-            color: #f8fafc;
-            margin-right: 0.5rem;
-        }
-
-        .main-container {
-            flex: 1;
-            padding: 50px 20px;
-            max-width: 900px;
-            margin: 0 auto;
-            width: 100%;
-        }
-
-        h3 {
-            color: #f8fafc;
-            font-weight: 600;
-            margin-top: 2rem;
-            margin-bottom: 1.5rem;
-            font-size: 1.3rem;
-        }
-
-        .issue-list {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 1.5rem;
-            margin-bottom: 2rem;
-        }
-
-        .issue-card {
-            background: linear-gradient(135deg, #1e2936 0%, #0f1419 100%);
-            border: 1px solid rgba(248, 250, 252, 0.3);
-            border-radius: 12px;
-            padding: 1.5rem;
-            transition: all 0.3s ease;
-        }
-
-        .issue-card:hover {
-            border-color: #f8fafc;
-            box-shadow: 0 8px 25px rgba(248, 250, 252, 0.2);
-        }
-
-        .issue-card i {
-            color: #f8fafc;
-            font-size: 1.5rem;
-            margin-right: 0.5rem;
-        }
-
-        .support-card {
-            background: linear-gradient(135deg, rgba(248, 250, 252, 0.1) 0%, rgba(212, 212, 212, 0.05) 100%);
-            border: 2px solid #f8fafc;
-            border-radius: 12px;
-            padding: 2rem;
-            text-align: center;
-            margin: 2rem 0;
-        }
-
-        .support-card h3 {
-            margin-top: 0;
-        }
-
-        .support-card a {
-            display: inline-block;
-            margin-top: 1rem;
-            padding: 0.75rem 1.5rem;
-            background: #f8fafc;
-            color: white;
-            border-radius: 8px;
-            text-decoration: none;
-            transition: all 0.3s ease;
-        }
-
-        .support-card a:hover {
-            background: #d4d4d8;
-            transform: translateY(-2px);
-        }
-
-        p {
-            line-height: 1.8;
-            margin-bottom: 1rem;
-        }
-
-        ul {
-            list-style: none;
-            margin-bottom: 1rem;
-        }
-
-        li {
-            padding: 0.5rem 0;
-            display: flex;
-            align-items: center;
-        }
-
-        li:before {
-            content: "✓";
-            color: #f8fafc;
-            font-weight: bold;
-            margin-right: 0.5rem;
-        }
-
-
-        a {
-            color: #f8fafc;
-            text-decoration: none;
-            transition: color 0.3s ease;
-        }
-
-        a:hover {
-            color: #ffffff;
-        }
-
-        .back-link {
-            display: inline-block;
-            margin: 2rem 0;
-            padding: 0.75rem 1.5rem;
-            background: rgba(248, 250, 252, 0.2);
-            border: 1px solid rgba(248, 250, 252, 0.5);
-            border-radius: 8px;
-            transition: all 0.3s ease;
-        }
-
-        .back-link:hover {
-            background: rgba(248, 250, 252, 0.4);
-            border-color: #f8fafc;
-        }
-
-        footer {
-            background: rgba(15, 20, 25, 0.8);
-            border-top: 1px solid rgba(248, 250, 252, 0.3);
-            text-align: center;
-            padding: 2rem;
-            color: #bdc3c7;
-            margin-top: auto;
-        }
-
-        @media (max-width: 768px) {
-            .header-section h1 {
-                font-size: 1.8rem;
-            }
-
-            .issue-list {
-                grid-template-columns: 1fr;
-            }
-        }
-    </style>
-</head>
+    <link rel="stylesheet" href="../page-shell.css"><meta name="description" content="Money Flow Tracker – Support"><link rel="canonical" href="https://natarajamurthy.github.io/projects/money-flow-tracker/support/"></head>
 
 <body>
     <a class="skip-link" href="#main-content" data-i18n="nav.skip">Skip to content</a>
 
-    <header>
-        <nav class="navbar navbar-expand-lg navbar-dark">
-            <div class="container-fluid">
-                <a class="navbar-brand" href="../">
-                    <i class="fas fa-money-bill-wave"></i><span data-i18n="nav.brand">Money Flow Tracker</span>
-                </a>
-                <div class="language-picker">
-                    <i class="fas fa-globe language-picker__icon" aria-hidden="true"></i>
-                    <label for="mft-lang-select" class="visually-hidden">Choose language</label>
-                    <select id="mft-lang-select" class="language-picker__select" aria-label="Choose language">
-                        <option>Language</option>
-                    </select>
-                    <span id="mft-lang-status" class="visually-hidden" role="status" aria-live="polite"></span>
-                </div>
-            </div>
-        </nav>
-
+    <nav class="top-nav" aria-label="Main navigation"><div class="container-fluid"><a class="navbar-brand" href="../"><img src="../mft_logo.png" width="38" height="38" alt=""><span data-i18n="nav.brand">Money Flow Tracker</span></a><div class="resource-nav"><a href="../user-guide/" data-i18n="cards.userGuide.title">User Guide</a><a href="../support/" data-i18n="cards.support.title" aria-current="page">Support</a><a href="../contact/" data-i18n="cards.contact.title">Contact Us</a></div><div class="language-picker"><i class="fas fa-globe language-picker__icon" aria-hidden="true"></i><label for="mft-lang-select" class="visually-hidden">Choose language</label><select id="mft-lang-select" class="language-picker__select" aria-label="Choose language"><option>English</option></select><span id="mft-lang-status" class="visually-hidden" role="status" aria-live="polite"></span></div></div></nav><header>
         <div class="header-section">
-            <h1><i class="fas fa-headset"></i><span data-i18n="cards.support.title">Support</span></h1>
+            <div class="header-inner"><div class="breadcrumb"><a href="../" data-i18n="nav.brand">Money Flow Tracker</a><span aria-hidden="true">›</span><span data-i18n="cards.support.title">Support</span></div><h1><i class="fas fa-headset"></i><span data-i18n="cards.support.title">Support</span></h1>
             <p data-i18n="pages.support.subtitle">We're here to help you get the most out of Money Flow Tracker</p>
-        </div>
+        </div></div>
     </header>
 
     <main class="main-container" id="main-content" tabindex="-1">
@@ -238,26 +28,26 @@
         <h3><i class="fas fa-exclamation-circle"></i> <span data-i18n="pages.support.commonIssues">Common Issues</span></h3>
 
         <div class="issue-list">
-            <div class="issue-card">
+            <a class="issue-card" href="mailto:mft-support@googlegroups.com?subject=MFT%20Support%3A%20Unable%20to%20add%20transactions">
                 <i class="fas fa-plus-circle"></i>
                 <strong data-i18n="support.issues.unable_add">Unable to add transactions</strong>
-            </div>
-            <div class="issue-card">
+            </a>
+            <a class="issue-card" href="mailto:mft-support@googlegroups.com?subject=MFT%20Support%3A%20Backup%20or%20restore%20problems">
                 <i class="fas fa-save"></i>
                 <strong data-i18n="support.issues.backup_restore">Backup or restore problems</strong>
-            </div>
-            <div class="issue-card">
+            </a>
+            <a class="issue-card" href="mailto:mft-support@googlegroups.com?subject=MFT%20Support%3A%20Report%20generation%20issues">
                 <i class="fas fa-chart-bar"></i>
                 <strong data-i18n="support.issues.report_generation">Report generation issues</strong>
-            </div>
-            <div class="issue-card">
+            </a>
+            <a class="issue-card" href="mailto:mft-support@googlegroups.com?subject=MFT%20Support%3A%20Application%20crashes">
                 <i class="fas fa-bug"></i>
                 <strong data-i18n="support.issues.crashes">Application crashes</strong>
-            </div>
-            <div class="issue-card">
+            </a>
+            <a class="issue-card" href="mailto:mft-support@googlegroups.com?subject=MFT%20Support%3A%20Account%20synchronization%20issues">
                 <i class="fas fa-sync"></i>
                 <strong data-i18n="support.issues.sync_issues">Account synchronization issues</strong>
-            </div>
+            </a>
         </div>
 
         <div class="support-card">
@@ -266,7 +56,7 @@
             <a href="mailto:mft-support@googlegroups.com"><i class="fas fa-paper-plane"></i> <span data-i18n="pages.support.sendEmail">Send Email</span></a>
         </div>
 
-        <h3><i class="fas fa-lightbulb"></i> <span data-i18n="pages.support.tipsTitle">Tips & Tricks</span></h3>
+        <h3><i class="fas fa-lightbulb"></i> <span data-i18n="pages.support.tipsTitle">Tips &amp; Tricks</span></h3>
         <ul>
             <li data-i18n="pages.support.tips.0">Regularly backup your data to avoid losing important information</li>
             <li data-i18n="pages.support.tips.1">Categorize transactions properly for better analytics</li>
@@ -278,10 +68,7 @@
         <a href="../" class="back-link"><i class="fas fa-arrow-left"></i> <span data-i18n="nav.back">Back to Money Flow Tracker</span></a>
 
         <details class="bottom-actions">
-            <summary class="bottom-actions__toggle" aria-label="Show Money Flow Tracker links">
-                <span class="bottom-actions__toggle-icon" aria-hidden="true"></span>
-            </summary>
-            <nav class="bottom-actions__list" aria-label="Money Flow Tracker links">
+            <summary class="bottom-actions__toggle">Money Flow Tracker links</summary><nav class="bottom-actions__list" aria-label="Money Flow Tracker links">
                 <a class="bottom-actions__link" href="https://play.google.com/store/apps/details?id=com.neo.moneyflowtracker" target="_blank" rel="noopener noreferrer" aria-label="Download Money Flow Tracker on Google Play">
                     <i class="fab fa-google-play" aria-hidden="true"></i><span class="visually-hidden" data-i18n="bottomActions.app">App Download</span>
                 </a>
@@ -301,11 +88,8 @@
         </details>
     </main>
 
-    <footer>
-        <span data-i18n="footer">© 2026 Money Flow Tracker | Developed by Nataraja Murthy</span>
-    </footer>
-
-    <script src="../i18n.js"></script>
+    <footer class="resource-footer"><div class="footer-inner"><div class="footer-links" aria-label="Resources"><a href="../">Home</a><a href="../user-guide/" data-i18n="cards.userGuide.title">User Guide</a><a href="../privacy-policy/" data-i18n="cards.privacy.title">Privacy Policy</a><a href="../terms-and-conditions/" data-i18n="cards.terms.title">Terms &amp; Conditions</a><a href="../contact/" data-i18n="cards.contact.title">Contact Us</a><a href="../support/" data-i18n="cards.support.title" aria-current="page">Support</a><a href="../delete-account/" data-i18n="cards.delete.title">Account Deletion</a></div><div class="footer-copy"><span data-i18n="footer">© 2026 Money Flow Tracker | Developed by Nataraja Murthy</span>
+    </div></div></footer><script src="../i18n.js"></script>
 
 </body>
 
