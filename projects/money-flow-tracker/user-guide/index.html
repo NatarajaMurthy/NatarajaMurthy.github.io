@@ -1,164 +1,14 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>MoneyFlowTracker - User Guide &amp; Feature Manual</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Roboto+Mono:wght@400;500&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
-<style>
-    @page {
-        size: A4;
-        margin: 15mm 15mm 15mm 15mm;
-        @bottom-right {
-            content: "Page " counter(page);
-            font-family: 'Roboto', sans-serif;
-            font-size: 8pt;
-            color: #5f6368;
-        }
-    }
-    *, *::before, *::after {
-        box-sizing: border-box;
-    }
-    body {
-        font-family: 'Roboto', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-        font-size: 10pt;
-        line-height: 1.6;
-        color: #202124;
-        background-color: #ffffff;
-        margin: 0;
-        padding: 30px 45px;
-    }
-    .doc-header-banner {
-        border-bottom: 2px solid #1a73e8;
-        padding-bottom: 14px;
-        margin-bottom: 25px;
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-    }
-    .badge {
-        background: #e6f4ea;
-        color: #137333;
-        padding: 4px 10px;
-        border-radius: 12px;
-        font-weight: 500;
-        font-size: 9pt;
-        display: inline-block;
-    }
-    h1, h2, h3, h4 {
-        font-family: 'Google Sans', 'Roboto', sans-serif;
-        color: #1a73e8;
-        font-weight: 500;
-        margin-top: 1.4em;
-        margin-bottom: 0.5em;
-        page-break-after: avoid;
-    }
-    h1 {
-        font-size: 20pt;
-        color: #202124;
-        border-bottom: 1px solid #dadce0;
-        padding-bottom: 8px;
-        margin-top: 0;
-    }
-    h2 {
-        font-size: 13.5pt;
-        border-bottom: 1px solid #f1f3f4;
-        padding-bottom: 4px;
-        color: #1a73e8;
-    }
-    h3 {
-        font-size: 11pt;
-        color: #202124;
-        font-weight: 700;
-    }
-    p {
-        margin: 0.6em 0;
-        color: #3c4043;
-    }
-    a {
-        color: #1a73e8;
-        text-decoration: none;
-    }
-    a:hover {
-        text-decoration: underline;
-    }
-    code {
-        font-family: 'Roboto Mono', monospace;
-        font-size: 9pt;
-        background-color: #f1f3f4;
-        color: #c5221f;
-        padding: 2px 5px;
-        border-radius: 4px;
-    }
-    .callout-card {
-        background-color: #e8f0fe;
-        border-left: 4px solid #1a73e8;
-        border-radius: 0 6px 6px 0;
-        padding: 10px 14px;
-        margin: 12px 0;
-        font-size: 9.5pt;
-        color: #174ea6;
-        page-break-inside: avoid;
-    }
-    .table-container {
-        width: 100%;
-        margin: 14px 0;
-        page-break-inside: avoid;
-        overflow-x: auto;
-    }
-    table {
-        width: 100%;
-        border-collapse: collapse;
-        font-size: 9.5pt;
-    }
-    th, td {
-        border: 1px solid #dadce0;
-        padding: 8px 10px;
-        text-align: left;
-    }
-    th {
-        background-color: #f1f3f4;
-        font-weight: 500;
-        color: #202124;
-    }
-    tr:nth-child(even) td {
-        background-color: #fafbfb;
-    }
-    ul, ol {
-        margin: 0.5em 0;
-        padding-left: 22px;
-        color: #3c4043;
-    }
-    li {
-        margin: 0.3em 0;
-    }
-    hr {
-        border: none;
-        border-top: 1px solid #dadce0;
-        margin: 25px 0;
-    }
-    .math-display {
-        display: block;
-        margin: 10px 0;
-        padding: 10px;
-        background: #f8f9fa;
-        border-left: 3px solid #1a73e8;
-        font-family: 'Roboto Mono', monospace;
-        font-size: 9.5pt;
-        color: #202124;
-    }
-    .math-inline {
-        font-family: 'Roboto Mono', monospace;
-        background: #f1f3f4;
-        padding: 1px 4px;
-        border-radius: 3px;
-    }
-</style>
-</head>
-<body>
-<div class="doc-header-banner">
+<link rel="stylesheet" href="../page-shell.css"><link rel="icon" href="../mft_logo.png" type="image/png"><link rel="apple-touch-icon" href="../mft_logo.png"><meta name="description" content="Money Flow Tracker – User Guide"><link rel="canonical" href="https://natarajamurthy.github.io/projects/money-flow-tracker/user-guide/"></head>
+<body class="guide">
+<a class="skip-link" href="#main-content" data-i18n="nav.skip">Skip to content</a><nav class="top-nav" aria-label="Main navigation"><div class="container-fluid"><a class="navbar-brand" href="../"><img src="../mft_logo.png" width="38" height="38" alt=""><span data-i18n="nav.brand">Money Flow Tracker</span></a><div class="resource-nav"><a href="../user-guide/" data-i18n="cards.userGuide.title" aria-current="page">User Guide</a><a href="../support/" data-i18n="cards.support.title">Support</a><a href="../contact/" data-i18n="cards.contact.title">Contact Us</a></div></div></nav><header class="header-section"><div class="header-inner"><div class="breadcrumb"><a href="../" data-i18n="nav.brand">Money Flow Tracker</a><span aria-hidden="true">›</span><span>User Guide</span></div><h1 id="moneyflowtracker-user-guide-feature-manual">MoneyFlowTracker User Guide &amp; Feature Manual</h1>
+
+</div></header><main class="main-container" id="main-content" tabindex="-1"><div class="doc-header-banner">
     <div>
         <strong style="font-size: 11pt; color: #1a73e8;">MoneyFlowTracker User Documentation</strong>
         <div style="font-size: 8.5pt; color: #5f6368;">Complete Application Guide &amp; User Manual</div>
@@ -166,35 +16,33 @@
     <span class="badge">Official App Guide</span>
 </div>
 
-<h1 id="moneyflowtracker-user-guide-feature-manual">MoneyFlowTracker User Guide & Feature Manual</h1>
-
 <p>Welcome to the official <strong>MoneyFlowTracker User Guide</strong>. This comprehensive manual is designed to help you master every aspect of your personal finances—from tracking everyday expenses and automating bank transaction logging, to setting smart budgets, eliminating debt, and planning for financial freedom with generative AI.</p>
 
-<hr/>
+<hr>
 
 <h2 id="table-of-contents">Table of Contents</h2>
-<ol>
+<div class="guide-search"><label for="guide-search">Find a topic</label><input type="search" id="guide-search" placeholder="Search guide topics" autocomplete="off"><p id="guide-search-status" role="status" aria-live="polite"></p></div><ol class="guide-index">
 <li><a href="#1-introduction-to-moneyflowtracker">Introduction to MoneyFlowTracker</a></li>
-<li><a href="#2-getting-started--initial-setup">Getting Started & Initial Setup</a></li>
-<li><a href="#3-managing-accounts--balances">Managing Accounts & Balances</a></li>
-<li><a href="#4-recording-transactions-expenses-income--transfers">Recording Transactions (Expenses, Income & Transfers)</a></li>
+<li><a href="#2-getting-started-initial-setup">Getting Started &amp; Initial Setup</a></li>
+<li><a href="#3-managing-accounts-balances">Managing Accounts &amp; Balances</a></li>
+<li><a href="#4-recording-transactions-expenses-income-transfers">Recording Transactions (Expenses, Income &amp; Transfers)</a></li>
 <li><a href="#5-automated-bank-transaction-detection">Automated Bank Transaction Detection</a></li>
-<li><a href="#6-smart-receipt-scanning-ocr--voice-input">Smart Receipt Scanning (OCR) & Voice Input</a></li>
-<li><a href="#7-splitting-bills--group-expenses">Splitting Bills & Group Expenses</a></li>
-<li><a href="#8-budgets--spending-limits">Budgets & Spending Limits</a></li>
-<li><a href="#9-financial-goals--savings-targets">Financial Goals & Savings Targets</a></li>
-<li><a href="#10-loans--debt-manager-borrowed--lent">Loans & Debt Manager (Borrowed & Lent)</a></li>
-<li><a href="#11-investment--portfolio-tracking">Investment & Portfolio Tracking</a></li>
-<li><a href="#12-financial-health--freedom-simulator">Financial Health & Freedom Simulator</a></li>
+<li><a href="#6-smart-receipt-scanning-ocr-voice-input">Smart Receipt Scanning (OCR) &amp; Voice Input</a></li>
+<li><a href="#7-splitting-bills-group-expenses">Splitting Bills &amp; Group Expenses</a></li>
+<li><a href="#8-budgets-spending-limits">Budgets &amp; Spending Limits</a></li>
+<li><a href="#9-financial-goals-savings-targets">Financial Goals &amp; Savings Targets</a></li>
+<li><a href="#10-loans-debt-manager-borrowed-lent">Loans &amp; Debt Manager (Borrowed &amp; Lent)</a></li>
+<li><a href="#11-investment-portfolio-tracking">Investment &amp; Portfolio Tracking</a></li>
+<li><a href="#12-financial-health-freedom-simulator">Financial Health &amp; Freedom Simulator</a></li>
 <li><a href="#13-ai-financial-advisor-gemini-chat">AI Financial Advisor (Gemini Chat)</a></li>
-<li><a href="#14-gamification-streaks-coins--rewards">Gamification: Streaks, Coins & Rewards</a></li>
-<li><a href="#15-home-screen-widgets-quick-add--dashboard">Home Screen Widgets (Quick Add & Dashboard)</a></li>
-<li><a href="#16-security-privacy--biometric-lock">Security, Privacy & Biometric Lock</a></li>
-<li><a href="#17-backups-cloud-sync--data-export">Backups, Cloud Sync & Data Export</a></li>
-<li><a href="#18-frequently-asked-questions-faq--troubleshooting">Frequently Asked Questions (FAQ) & Troubleshooting</a></li>
+<li><a href="#14-gamification-streaks-coins-rewards">Gamification: Streaks, Coins &amp; Rewards</a></li>
+<li><a href="#15-home-screen-widgets-quick-add-dashboard">Home Screen Widgets (Quick Add &amp; Dashboard)</a></li>
+<li><a href="#16-security-privacy-biometric-lock">Security, Privacy &amp; Biometric Lock</a></li>
+<li><a href="#17-backups-cloud-sync-data-export">Backups, Cloud Sync &amp; Data Export</a></li>
+<li><a href="#18-frequently-asked-questions-faq-troubleshooting">Frequently Asked Questions (FAQ) &amp; Troubleshooting</a></li>
 
 </ol>
-<hr/>
+<hr>
 
 <h2 id="1-introduction-to-moneyflowtracker">1. Introduction to MoneyFlowTracker</h2>
 
@@ -202,28 +50,28 @@
 
 <h3 id="core-highlights">Core Highlights</h3>
 <ul>
-<li><strong>100% Privacy & Local Security</strong>: Your records remain on your phone unless you explicitly choose to back them up to your private Google Drive or sync via encrypted cloud.</li>
+<li><strong>100% Privacy &amp; Local Security</strong>: Your records remain on your phone unless you explicitly choose to back them up to your private Google Drive or sync via encrypted cloud.</li>
 <li><strong>Hands-Free Detection</strong>: Detects incoming bank SMS alerts and notifications to record expenses with a single tap.</li>
 <li><strong>Smart AI Companion</strong>: Built-in Google Gemini financial assistant analyzes your habits and gives personalized tips.</li>
 <li><strong>Comprehensive Wealth Overview</strong>: One consolidated dashboard for Cash, Bank Accounts, Credit Cards, Debts, and Investments.</li>
 
 </ul>
-<hr/>
+<hr>
 
-<h2 id="2-getting-started-initial-setup">2. Getting Started & Initial Setup</h2>
+<h2 id="2-getting-started-initial-setup">2. Getting Started &amp; Initial Setup</h2>
 
 <p>When you open MoneyFlowTracker for the first time, a streamlined setup wizard guides you through essential configurations:</p>
 
 <h3 id="step-1-choose-your-base-currency">Step 1: Choose Your Base Currency</h3>
 <ol>
-<li>Select your local currency from the international currency list (e.g., USD <code><span class="math-inline"></code>, EUR <code>€</code>, GBP <code>£</code>, INR <code>₹</code>, CAD <code></span></code>, JPY <code>¥</code>).</li>
-<li>Your base currency applies across all dashboards, budget limits, and reports. You can update this later in <strong>Settings > Currency</strong>.</li>
+<li>Select your local currency from the international currency list (e.g., USD <code><span class="math-inline"></span></code>, EUR <code>€</code>, GBP <code>£</code>, INR <code>₹</code>, CAD <code></code>, JPY <code>¥</code>).</li>
+<li>Your base currency applies across all dashboards, budget limits, and reports. You can update this later in <strong>Settings &gt; Currency</strong>.</li>
 
 </ol>
 <h3 id="step-2-select-your-account-mode">Step 2: Select Your Account Mode</h3>
 <p>MoneyFlowTracker accommodates your preferred privacy level:</p>
 <ul>
-<li><strong>Guest Mode (Free & Offline)</strong>: No sign-in required. Your data is stored exclusively on your device.</li>
+<li><strong>Guest Mode (Free &amp; Offline)</strong>: No sign-in required. Your data is stored exclusively on your device.</li>
 <li><strong>Google Account (Free)</strong>: Sign in with your Google account to enable automated, private backups to your personal Google Drive app space.</li>
 <li><strong>Elite / Premium</strong>: Unlocks real-time cross-device cloud sync, unlimited AI queries, advanced analytics, and custom app icons.</li>
 
@@ -234,9 +82,9 @@
 <li><strong>SMS (Optional)</strong>: Enables automatic transaction detection from your incoming bank alerts.</li>
 
 </ul>
-<hr/>
+<hr>
 
-<h2 id="3-managing-accounts-balances">3. Managing Accounts & Balances</h2>
+<h2 id="3-managing-accounts-balances">3. Managing Accounts &amp; Balances</h2>
 
 <p>Accounts represent the physical or digital containers holding your money.</p>
 
@@ -261,9 +109,9 @@
 </ol>
 <div class="callout-card"><strong>Tip</strong>: When paying credit card bills, use the <strong>Transfer</strong> feature to move money from your Bank Account to your Credit Card. This prevents double-counting expenses!</div>
 
-<hr/>
+<hr>
 
-<h2 id="4-recording-transactions-expenses-income-transfers">4. Recording Transactions (Expenses, Income & Transfers)</h2>
+<h2 id="4-recording-transactions-expenses-income-transfers">4. Recording Transactions (Expenses, Income &amp; Transfers)</h2>
 
 <p>Logging your money flow is fast, flexible, and intuitive.</p>
 
@@ -282,7 +130,7 @@
 <li>Tap <strong>Save Transaction</strong>.</li>
 
 </ol>
-<hr/>
+<hr>
 
 <h2 id="5-automated-bank-transaction-detection">5. Automated Bank Transaction Detection</h2>
 
@@ -298,15 +146,15 @@
 </ol>
 <h3 id="reviewing-detected-transactions">Reviewing Detected Transactions</h3>
 <ul>
-<li>Open <strong>Menu > Detected Transactions</strong> to view all staged incoming transactions.</li>
+<li>Open <strong>Menu &gt; Detected Transactions</strong> to view all staged incoming transactions.</li>
 <li>You can approve, edit categories, or dismiss unrecognized alerts in bulk.</li>
 
 </ul>
 <div class="callout-card"><strong>Privacy Guarantee</strong>: MoneyFlowTracker never reads personal OTPs, private chats, or non-financial messages. The parser activates strictly on financial keywords.</div>
 
-<hr/>
+<hr>
 
-<h2 id="6-smart-receipt-scanning-ocr-voice-input">6. Smart Receipt Scanning (OCR) & Voice Input</h2>
+<h2 id="6-smart-receipt-scanning-ocr-voice-input">6. Smart Receipt Scanning (OCR) &amp; Voice Input</h2>
 
 <h3 id="camera-receipt-scanner-ocr">Camera Receipt Scanner (OCR)</h3>
 <ol>
@@ -322,15 +170,15 @@
 <li>The AI engine parses your words into the correct amount, category, and account!</li>
 
 </ol>
-<hr/>
+<hr>
 
-<h2 id="7-splitting-bills-group-expenses">7. Splitting Bills & Group Expenses</h2>
+<h2 id="7-splitting-bills-group-expenses">7. Splitting Bills &amp; Group Expenses</h2>
 
 <p>Sharing expenses with roommates, partners, or travel companions is effortless.</p>
 
 <h3 id="how-to-split-an-expense">How to Split an Expense</h3>
 <ol>
-<li>Open any recorded transaction or tap <strong>Add > Split Transaction</strong>.</li>
+<li>Open any recorded transaction or tap <strong>Add &gt; Split Transaction</strong>.</li>
 <li>Select an existing <strong>Group</strong> (e.g., "Apartment 4B", "Road Trip 2026") or create a new group.</li>
 <li>Choose how to divide the cost:</li>
 </ol>
@@ -340,9 +188,9 @@
 <li>The app tracks who owes whom and calculates settlement balances without confusing math.</li>
 
 </ol>
-<hr/>
+<hr>
 
-<h2 id="8-budgets-spending-limits">8. Budgets & Spending Limits</h2>
+<h2 id="8-budgets-spending-limits">8. Budgets &amp; Spending Limits</h2>
 
 <p>Take control of impulsive spending by setting proactive monthly targets.</p>
 
@@ -356,14 +204,14 @@
 </ol>
 <h3 id="tracking-budget-progress">Tracking Budget Progress</h3>
 <ul>
-<li><strong>Green Progress Bar (< 75%)</strong>: You are safely within your budget.</li>
+<li><strong>Green Progress Bar (&lt; 75%)</strong>: You are safely within your budget.</li>
 <li><strong>Amber Progress Bar (75% – 90%)</strong>: Approaching the spending limit.</li>
-<li><strong>Red Alert (> 100%)</strong>: Over budget! MoneyFlowTracker delivers a high-priority alert when a transaction pushes you past 100%.</li>
+<li><strong>Red Alert (&gt; 100%)</strong>: Over budget! MoneyFlowTracker delivers a high-priority alert when a transaction pushes you past 100%.</li>
 
 </ul>
-<hr/>
+<hr>
 
-<h2 id="9-financial-goals-savings-targets">9. Financial Goals & Savings Targets</h2>
+<h2 id="9-financial-goals-savings-targets">9. Financial Goals &amp; Savings Targets</h2>
 
 <p>Turn your dreams into realistic milestones—whether building a 6-month emergency fund, saving for a home down payment, or booking a vacation.</p>
 
@@ -377,9 +225,9 @@
 <li>Watch your progress ring fill up and celebrate with milestone badges!</li>
 
 </ol>
-<hr/>
+<hr>
 
-<h2 id="10-loans-debt-manager-borrowed-lent">10. Loans & Debt Manager (Borrowed & Lent)</h2>
+<h2 id="10-loans-debt-manager-borrowed-lent">10. Loans &amp; Debt Manager (Borrowed &amp; Lent)</h2>
 
 <p>Never forget who owes you money—or whom you need to pay back.</p>
 
@@ -389,25 +237,25 @@
 <li><strong>Lent (They Owe Me)</strong>: Money lent to colleagues, friends, or family members.</li>
 
 </ol>
-<h3 id="tracking-repayments-emis">Tracking Repayments & EMIs</h3>
+<h3 id="tracking-repayments-emis">Tracking Repayments &amp; EMIs</h3>
 <ul>
 <li>Record individual partial payments against any loan.</li>
 <li>View remaining principal balances and cumulative repayment history.</li>
 <li>Set automated reminders to alert you before an EMI or payment deadline arrives.</li>
 
 </ul>
-<hr/>
+<hr>
 
-<h2 id="11-investment-portfolio-tracking">11. Investment & Portfolio Tracking</h2>
+<h2 id="11-investment-portfolio-tracking">11. Investment &amp; Portfolio Tracking</h2>
 
 <p>Consolidate your long-term assets alongside your daily cash flow.</p>
 
 <h3 id="supported-asset-classes">Supported Asset Classes</h3>
 <ul>
 <li><strong>Public Equities (Stocks)</strong>: Global and domestic stock holdings.</li>
-<li><strong>Mutual Funds & ETFs</strong>: Systematic investment plans (SIPs).</li>
-<li><strong>Precious Metals & Crypto</strong>: Gold, Silver, and digital asset balances.</li>
-<li><strong>Fixed Deposits & Bonds</strong>: Term deposits and guaranteed return assets.</li>
+<li><strong>Mutual Funds &amp; ETFs</strong>: Systematic investment plans (SIPs).</li>
+<li><strong>Precious Metals &amp; Crypto</strong>: Gold, Silver, and digital asset balances.</li>
+<li><strong>Fixed Deposits &amp; Bonds</strong>: Term deposits and guaranteed return assets.</li>
 
 </ul>
 <h3 id="features">Features</h3>
@@ -416,9 +264,9 @@
 <li>View your overall <strong>Asset vs. Liability</strong> balance sheet in the <strong>Financial Overview</strong> screen.</li>
 
 </ul>
-<hr/>
+<hr>
 
-<h2 id="12-financial-health-freedom-simulator">12. Financial Health & Freedom Simulator</h2>
+<h2 id="12-financial-health-freedom-simulator">12. Financial Health &amp; Freedom Simulator</h2>
 
 <p>MoneyFlowTracker transforms raw numbers into actionable financial intelligence.</p>
 
@@ -439,7 +287,7 @@
 <h3 id="future-simulator">Future Simulator</h3>
 <p>Project your wealth 5, 10, or 25 years into the future using compound interest projections based on your real savings rate.</p>
 
-<hr/>
+<hr>
 
 <h2 id="13-ai-financial-advisor-gemini-chat">13. AI Financial Advisor (Gemini Chat)</h2>
 
@@ -460,9 +308,9 @@
 </ul>
 <div class="callout-card">All questions are processed securely, and your personal identity is never attached to AI prompts.</div>
 
-<hr/>
+<hr>
 
-<h2 id="14-gamification-streaks-coins-rewards">14. Gamification: Streaks, Coins & Rewards</h2>
+<h2 id="14-gamification-streaks-coins-rewards">14. Gamification: Streaks, Coins &amp; Rewards</h2>
 
 <p>Staying consistent with money tracking can be challenging. MoneyFlowTracker makes it rewarding!</p>
 
@@ -472,17 +320,17 @@
 <li>Collect daily bonus coins with consecutive-day multipliers.</li>
 
 </ul>
-<h3 id="earning-spending-coins">Earning & Spending Coins</h3>
+<h3 id="earning-spending-coins">Earning &amp; Spending Coins</h3>
 <ul>
 <li><strong>Earn Coins by</strong>: Logging daily expenses, creating budgets, hitting savings goals, and referring friends.</li>
 <li><strong>Spend Coins on</strong>:</li>
 </ul>
 <p>- Unlocking premium visual app icons (e.g., Luxury Gold, Minimalist Dark).</p>
-<p>- Unlocking custom dark & OLED themes.</p>
+<p>- Unlocking custom dark &amp; OLED themes.</p>
 
-<hr/>
+<hr>
 
-<h2 id="15-home-screen-widgets-quick-add-dashboard">15. Home Screen Widgets (Quick Add & Dashboard)</h2>
+<h2 id="15-home-screen-widgets-quick-add-dashboard">15. Home Screen Widgets (Quick Add &amp; Dashboard)</h2>
 
 <p>Interact with MoneyFlowTracker right from your Android home screen without launching the full app.</p>
 
@@ -503,15 +351,15 @@
 <li>Drag and drop your preferred widget onto your home screen.</li>
 
 </ol>
-<hr/>
+<hr>
 
-<h2 id="16-security-privacy-biometric-lock">16. Security, Privacy & Biometric Lock</h2>
+<h2 id="16-security-privacy-biometric-lock">16. Security, Privacy &amp; Biometric Lock</h2>
 
 <p>Your financial peace of mind is our highest engineering priority.</p>
 
 <h3 id="biometric-app-lock">Biometric App Lock</h3>
 <ol>
-<li>Open <strong>Settings > Security & Privacy</strong>.</li>
+<li>Open <strong>Settings &gt; Security &amp; Privacy</strong>.</li>
 <li>Toggle on <strong>Biometric Lock</strong>.</li>
 <li>Choose your preferred authentication method: <strong>Fingerprint</strong>, <strong>Face Unlock</strong>, or <strong>Device PIN/Pattern</strong>.</li>
 <li>Configure the auto-lock timer (Immediate, 1 Minute, or 5 Minutes).</li>
@@ -520,13 +368,13 @@
 <h3 id="hardware-backed-data-encryption">Hardware-Backed Data Encryption</h3>
 <p>All records stored on your phone are continuously protected with <strong>256-bit AES SQLCipher encryption</strong>, linked to your device's hardware Android Keystore. Even if someone gains physical access to your phone's file storage, your database cannot be read without the cryptographic key.</p>
 
-<hr/>
+<hr>
 
-<h2 id="17-backups-cloud-sync-data-export">17. Backups, Cloud Sync & Data Export</h2>
+<h2 id="17-backups-cloud-sync-data-export">17. Backups, Cloud Sync &amp; Data Export</h2>
 
 <h3 id="automated-google-drive-backups">Automated Google Drive Backups</h3>
 <ol>
-<li>Navigate to <strong>Profile > Backup & Restore</strong>.</li>
+<li>Navigate to <strong>Profile &gt; Backup &amp; Restore</strong>.</li>
 <li>Tap <strong>Sign in with Google</strong>.</li>
 <li>Toggle on <strong>Automatic Daily Backups</strong>.</li>
 <li>Backups are stored in your private Google Drive AppData folder, ensuring total isolation from other files.</li>
@@ -537,17 +385,17 @@
 <li>Create an encrypted snapshot at any time and save it to your phone storage, SD card, or email it to yourself.</li>
 
 </ul>
-<h3 id="exporting-reports-pdf-excel-csv">Exporting Reports (PDF & Excel / CSV)</h3>
+<h3 id="exporting-reports-pdf-excel-csv">Exporting Reports (PDF &amp; Excel / CSV)</h3>
 <ol>
 <li>Go to <strong>Transactions</strong> or <strong>Financial Overview</strong>.</li>
 <li>Tap the <strong>Export</strong> icon.</li>
 <li>Select your date range and file format (<strong>Excel .xlsx</strong>, <strong>CSV</strong>, or <strong>Formatted PDF Report</strong>).</li>
-<li>Tap <strong>Generate & Share</strong> to send the report via WhatsApp, email, or Google Drive.</li>
+<li>Tap <strong>Generate &amp; Share</strong> to send the report via WhatsApp, email, or Google Drive.</li>
 
 </ol>
-<hr/>
+<hr>
 
-<h2 id="18-frequently-asked-questions-faq-troubleshooting">18. Frequently Asked Questions (FAQ) & Troubleshooting</h2>
+<h2 id="18-frequently-asked-questions-faq-troubleshooting">18. Frequently Asked Questions (FAQ) &amp; Troubleshooting</h2>
 
 <h3 id="q1-is-moneyflowtracker-free-to-use">Q1: Is MoneyFlowTracker free to use?</h3>
 <p><strong>Yes.</strong> All core tracking features, offline encryption, manual backups, category budgets, loans, and standard reports are completely free. Optional Elite subscriptions unlock real-time multi-device cloud sync and unlimited AI prompts.</p>
@@ -563,19 +411,19 @@
 </ul>
 <h3 id="q4-why-are-bank-sms-not-detecting-automatically">Q4: Why are bank SMS not detecting automatically?</h3>
 <ol>
-<li>Ensure the SMS permission is granted in <strong>Settings > Permissions</strong>.</li>
+<li>Ensure the SMS permission is granted in <strong>Settings &gt; Permissions</strong>.</li>
 <li>Verify your bank's sender ID is not marked as spam in your default SMS app.</li>
 <li>If using notification tracking, ensure <strong>Notification Listener</strong> access is enabled in Android System Settings.</li>
 
 </ol>
-<hr/>
+<hr>
 
 <p><em>Thank you for choosing MoneyFlowTracker—empowering your journey toward financial freedom.</em></p>
 
 
-<hr/>
-<div style="text-align: center; font-size: 8pt; color: #70757a; margin-top: 20px;">
+<hr>
+<div style="text-align: center; font-size: 8pt; color: #70757a; margin-top: 20px;" class="guide-end">
     MoneyFlowTracker • Master Your Finances with Privacy, Automation &amp; Intelligence • Version 0.3.21
 </div>
-</body>
+<a class="back-link" href="../">Back to Money Flow Tracker</a></main><footer class="resource-footer"><div class="footer-inner"><div class="footer-links" aria-label="Resources"><a href="../">Home</a><a href="../user-guide/" data-i18n="cards.userGuide.title" aria-current="page">User Guide</a><a href="../privacy-policy/" data-i18n="cards.privacy.title">Privacy Policy</a><a href="../terms-and-conditions/" data-i18n="cards.terms.title">Terms &amp; Conditions</a><a href="../contact/" data-i18n="cards.contact.title">Contact Us</a><a href="../support/" data-i18n="cards.support.title">Support</a><a href="../delete-account/" data-i18n="cards.delete.title">Account Deletion</a></div><div class="footer-copy"><span data-i18n="footer">© 2026 Money Flow Tracker</span></div></div></footer><script src="../i18n.js"></script><script src="../shell.js"></script></body>
 </html>
