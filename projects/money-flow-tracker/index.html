@@ -73,6 +73,45 @@
             margin: 0 auto 2rem;
         }
 
+        /* Keep the primary install action visible in both themes. */
+        .hero-section .hero-install-cta {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.65rem;
+            min-height: 48px;
+            max-width: 100%;
+            padding: 0.8rem 1.4rem;
+            border: 1px solid #047857;
+            border-radius: 10px;
+            background: #047857;
+            color: #ffffff;
+            font-size: 1rem;
+            font-weight: 700;
+            line-height: 1.4;
+            text-align: center;
+            text-decoration: none;
+            overflow-wrap: anywhere;
+        }
+
+        .hero-section .hero-install-cta:hover {
+            background: #065f46;
+            border-color: #065f46;
+            color: #ffffff;
+        }
+
+        .hero-section .hero-install-cta:focus-visible {
+            outline: 3px solid #34d399;
+            outline-offset: 4px;
+        }
+
+        .hero-install-cta svg {
+            flex: 0 0 auto;
+            width: 1.2rem;
+            height: 1.2rem;
+            fill: currentColor;
+        }
+
         .main-container {
             flex: 1;
             padding: 50px 20px;
@@ -253,6 +292,10 @@
             <i class="fas fa-chart-line" aria-hidden="true"></i>
             <h1 data-i18n="hero.title">Money Flow Tracker</h1>
             <p data-i18n="hero.subtitle">Manage personal finances, expenses, budgets and savings goals with ease and precision.</p>
+            <a class="hero-install-cta" href="https://play.google.com/store/apps/details?id=com.neo.moneyflowtracker&amp;utm_source=mft_website&amp;utm_medium=organic&amp;utm_campaign=homepage_install">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 3.5v17L20 12 5 3.5z"/></svg>
+                <span data-i18n="hero.install">Get it on Google Play</span>
+            </a>
         </section>
     </header>
 
