@@ -354,3 +354,99 @@ xslide
   box-shadow: 0px 0px 30px rgba(255, 255, 255, 0.123);
   cursor: pointer;
 }
+
+/* Articles: scoped, responsive editorial cards */
+#articles {
+  scroll-margin-top: 76px;
+  padding: 72px 16px 24px;
+}
+#articles .articles-wrap {
+  width: 100%;
+  max-width: 1120px;
+  margin-inline: auto;
+}
+#articles .articles-intro {
+  max-width: 680px;
+  margin-bottom: 28px;
+}
+#articles .articles-eyebrow,
+#articles .article-category {
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  color: #9edbff;
+}
+#articles .articles-intro h2 {
+  margin: 8px 0 12px;
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  font-weight: 700;
+}
+#articles .articles-intro > p:last-child,
+#articles .article-summary {
+  color: #d1d9e5;
+  line-height: 1.65;
+}
+#articles .articles-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+  gap: 18px;
+}
+#articles .article-card {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: clamp(18px, 3vw, 26px);
+  border: 1px solid #455368;
+  border-radius: 14px;
+  background: #132031;
+  color: #f4f7fb;
+  overflow-wrap: anywhere;
+}
+#articles .article-card-mft {
+  border-top: 3px solid #6ee7b7;
+}
+#articles .article-card-mft .article-category {
+  color: #6ee7b7;
+}
+#articles .article-card p,
+#articles .article-card h3 {
+  margin: 0;
+}
+#articles .article-card h3 {
+  font-size: 1.25rem;
+  line-height: 1.45;
+  font-weight: 700;
+}
+#articles .article-date {
+  color: #aebdce;
+  font-size: .82rem;
+}
+#articles .article-read,
+#articles .article-collection {
+  display: inline-block;
+  line-height: 1.5;
+  padding-block: 10px;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+#articles .article-read {
+  margin-top: auto;
+  font-weight: 700;
+  color: #9edbff;
+}
+#articles .article-collection {
+  color: #d1d9e5;
+  font-size: .88rem;
+  border-top: 1px solid #455368;
+}
+#articles a:focus-visible {
+  outline: 3px solid #f9d76d;
+  outline-offset: 4px;
+  border-radius: 3px;
+}
+@media (max-width: 575px) {
+  #articles { padding-top: 36px; }
+  #articles .articles-grid { grid-template-columns: 1fr; }
+}
