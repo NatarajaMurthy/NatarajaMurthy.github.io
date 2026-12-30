@@ -9,76 +9,76 @@
     "subtitle": "Administra finanzas personales, gastos, presupuestos y metas de ahorro con facilidad y precisión.", "install": "Descargar en Google Play"
   },
   "features": {
-    "heading": "Características",
-    "sub": "Resumen conciso de lo que ofrece Money Flow Tracker — organizado por capacidades.",
+    "heading": "Más formas de gestionar tu dinero",
+    "sub": "Descubre las herramientas que encajan con tus hábitos diarios.",
     "transaction": {
-      "title": "1. Gestión Integral de Transacciones",
+      "title": "1. Registra ingresos y gastos",
       "items": [
         "Registro de ingresos y gastos: Registra montos, fechas, notas y etiquetas para cada transacción.",
-        "Historial detallado: Pantalla de transacciones con filtros y búsqueda (SearchQuery).",
+        "Encuentra transacciones anteriores con búsqueda y filtros.",
         "Organización por cuentas: Administra múltiples cuentas (Banco, Efectivo, Tarjetas)."
       ]
     },
     "budget": {
-      "title": "2. Presupuestos Inteligentes y Metas",
+      "title": "2. Planifica tus gastos mensuales",
       "items": [
-        "Planificación de presupuestos: Crea y edita presupuestos por categoría (AddEditBudgetDialog).",
+        "Establece límites de gasto por categoría.",
         "Seguimiento de progreso: Indicadores visuales del presupuesto restante.",
         "Metas financieras: Rastrea metas de ahorro a largo plazo."
       ]
     },
     "insights": {
-      "title": "3. Perspectivas y Analíticas Avanzadas",
+      "title": "3. Entiende tus gastos",
       "items": [
-        "Tendencias visuales: Gráficas interactivas TrendBarCharts para el gasto en el tiempo.",
+        "Consulta gráficos sencillos de gastos a lo largo del tiempo.",
         "Desglose por categoría: Ve qué categorías consumen tu presupuesto.",
         "Decisiones basadas en datos: Usa el historial para identificar ahorros."
       ]
     },
     "loan": {
-      "title": "4. Gestión de Préstamos y Deudas",
+      "title": "4. Controla el dinero prestado y las deudas",
       "items": [
-        "Seguimiento de préstamos: Administra dinero prestado/prestado con LoanSettings y DAO.",
+        "Registra lo que debes y lo que te deben.",
         "Recordatorios de pago: Lleva seguimiento de fechas y compromisos."
       ]
     },
     "categories": {
-      "title": "5. Gestión Personalizada de Categorías",
+      "title": "5. Organiza tus gastos",
       "items": [
-        "Categorías personalizadas: Crea, edita y elimina categorías vía CategoriesScreen.",
+        "Crea, modifica y elimina categorías.",
         "Datos pre-cargados: Categorías por defecto incluidas para empezar rápido."
       ]
     },
     "notifications": {
-      "title": "6. Notificaciones y Recordatorios Inteligentes",
+      "title": "6. Mantén tus planes presentes",
       "items": [
         "Resúmenes diarios: Recibe un resumen diario de tus gastos.",
-        "Alertas inteligentes: Triggers para límites de presupuesto y metas.",
+        "Recibe avisos sobre presupuestos y metas.",
         "Alertas críticas: Notificaciones de alta prioridad para actualizaciones importantes."
       ]
     },
     "cloud": {
-      "title": "7. Integración en la Nube y Seguridad",
+      "title": "7. Elige cómo hacer copias y sincronizar",
       "items": [
-        "Autenticación segura: Firebase Auth y Google Sign-In.",
-        "Sincronización en tiempo real: Firebase Database opcional.",
-        "Seguridad mejorada: Google reCAPTCHA y Crashlytics."
+        "Inicia sesión con Google si lo deseas.",
+        "Elige las opciones de copia y sincronización disponibles.",
+        "Consulta la política de privacidad sobre el tratamiento de datos."
       ]
     },
     "premium": {
-      "title": "8. Experiencia Premium y Mantenimiento",
+      "title": "8. Adapta la app a ti",
       "items": [
-        "Compras dentro de la app: Google Play Billing para funciones premium.",
-        "Retroalimentación: FeedbackScreen integrado para sugerencias.",
-        "Actualizaciones: Integración con App Update API de Google Play.",
-        "UI moderna: Construido con Jetpack Compose y Material3 (modo oscuro listo)."
+        "Consulta las funciones premium opcionales y los precios actuales.",
+        "Envía sugerencias desde la app.",
+        "Consulta Google Play para ver la última versión.",
+        "Elige un tema claro u oscuro."
       ]
     },
     "privacy": {
-      "title": "9. Enfoque de Privacidad",
+      "title": "9. Gestiona tus datos y preferencias",
       "items": [
-        "Persistencia local: Room Database como almacenamiento primario en el dispositivo.",
-        "Gestión de preferencias: DataStore Preferences para ajustes y estado de onboarding."
+        "Guarda tus registros cotidianos en el dispositivo.",
+        "Ajusta tus preferencias y revisa las opciones de copia antes de cambiar de dispositivo."
       ]
     }
   },

@@ -10,76 +10,76 @@
     "install": "Get it on Google Play"
   },
   "features": {
-    "heading": "Features",
-    "sub": "A concise overview of what Money Flow Tracker offers — organized by capability.",
+    "heading": "Explore more ways to manage your money",
+    "sub": "Find the tools that fit your everyday money habits.",
     "transaction": {
-      "title": "1. Comprehensive Transaction Management",
+      "title": "1. Track what comes in and goes out",
       "items": [
-        "Income & Expense Tracking: Log amounts, dates, notes and tags for each transaction.",
-        "Detailed History: Transactions screen with filtering and search (SearchQuery).",
-        "Account-Based Organization: Manage multiple accounts (Bank, Cash, Cards)."
+        "Record income and expenses with dates, amounts and notes.",
+        "Find past transactions by searching and filtering your history.",
+        "Keep cash, bank accounts and cards organized separately."
       ]
     },
     "budget": {
-      "title": "2. Smart Budgeting & Goal Setting",
+      "title": "2. Plan your monthly spending",
       "items": [
-        "Budget Planning: Create and edit budgets by category (AddEditBudgetDialog).",
-        "Progress Tracking: Visual indicators showing remaining budget.",
-        "Financial Goals: Track long-term savings and commitments."
+        "Set spending limits for categories such as groceries and transport.",
+        "See how much of each budget remains as you record expenses.",
+        "Track savings goals and upcoming commitments."
       ]
     },
     "insights": {
-      "title": "3. Advanced Insights & Analytics",
+      "title": "3. Understand your spending",
       "items": [
-        "Visual Trends: Interactive TrendBarCharts for spending over time.",
-        "Category Breakdown: See which categories consume your budget.",
-        "Data-Driven Decisions: Use history to identify savings opportunities."
+        "See how spending changes over time with clear charts.",
+        "Find the categories where most of your money goes.",
+        "Review your history to spot habits you want to change."
       ]
     },
     "loan": {
-      "title": "4. Loan & Debt Management",
+      "title": "4. Keep track of money borrowed or lent",
       "items": [
-        "Loan Tracking: Manage borrowed/lent money with LoanSettings and DAO support.",
-        "Repayment Reminders: Keep track of deadlines and commitments."
+        "Record money you owe and money others owe you.",
+        "Keep repayment dates and commitments in view."
       ]
     },
     "categories": {
-      "title": "5. Personalized Category Management",
+      "title": "5. Organize expenses your way",
       "items": [
-        "Custom Categories: Create, edit, and delete categories via CategoriesScreen.",
-        "Pre-seeded Data: Default categories included for a fast start."
+        "Create and edit categories that match your life.",
+        "Start quickly with ready-made categories."
       ]
     },
     "notifications": {
-      "title": "6. Intelligent Notifications & Reminders",
+      "title": "6. Stay aware of your plans",
       "items": [
-        "Daily Summaries: Receive a daily recap of spending.",
-        "Smart Alerts: WorkManager-driven alerts for budget limits and goals.",
-        "Core Alerts: High-priority notifications for critical updates."
+        "Review daily spending summaries.",
+        "Use reminders to keep budget limits and goals in mind.",
+        "Stay informed about important app updates."
       ]
     },
     "cloud": {
-      "title": "7. Cloud Integration & Security",
+      "title": "7. Choose how you back up and sync",
       "items": [
-        "Secure Authentication: Firebase Auth and Google Sign-In support.",
-        "Real-time Sync: Optional Firebase Database sync across devices.",
-        "Enhanced Security: Google reCAPTCHA and Crashlytics for reliability."
+        "Sign in with Google if you choose to use account-based features.",
+        "Choose available backup and sync options for your devices.",
+        "Review the privacy policy for how information is handled."
       ]
     },
     "premium": {
-      "title": "8. Premium Experience & Maintenance",
+      "title": "8. Make the app work for you",
       "items": [
-        "In-App Purchases: Google Play Billing for premium features.",
-        "User Feedback: Built-in FeedbackScreen for suggestions.",
-        "Seamless Updates: Google Play App Update API integration.",
-        "Modern UI: Built with Jetpack Compose and Material3 (dark-mode ready)."
+        "Explore optional premium features and current prices in the app.",
+        "Send suggestions from within the app.",
+        "Check Google Play for the latest app version.",
+        "Choose a light or dark look that suits you."
       ]
     },
     "privacy": {
-      "title": "9. Privacy-First Approach",
+      "title": "9. Manage your records and preferences",
       "items": [
-        "Local Persistence: Room Database as primary on-device storage.",
-        "Preference Management: DataStore Preferences for settings and onboarding state."
+        "Keep your everyday records on your device.",
+        "Adjust your preferences and learn about backup options before changing devices."
       ]
     }
   },
