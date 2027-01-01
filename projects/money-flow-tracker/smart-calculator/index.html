@@ -12,11 +12,12 @@
 <meta property="og:description" content="Split bills, try a 50/30/20 budget, prepare for annual bills and plan savings with exact amounts.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://natarajamurthy.github.io/projects/money-flow-tracker/smart-calculator/">
+<script src="theme.js"></script>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to calculator</a>
-<header><a class="wordmark site-home" href="../"><img class="brand-logo" src="../mft_logo.png" width="36" height="36" alt=""><span>Money Flow Tracker</span></a><span class="pill">Free tool · English</span></header>
+<header><a class="wordmark site-home" href="../"><img class="brand-logo" src="../mft_logo.png" width="36" height="36" alt=""><span>Money Flow Tracker</span></a><div class="header-actions"><span class="pill">Free tool · English</span><button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to light theme" hidden><span id="theme-icon" aria-hidden="true">☀</span><span id="theme-label">Light mode</span></button></div></header>
 <main id="main" tabindex="-1">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Money Flow Tracker</a><span aria-hidden="true">/</span><span aria-current="page">Smart Calculator</span></nav>
 <div class="hero"><div class="eyebrow">Free financial education tool</div><h1>Small calculations.<br>Clear money decisions.</h1><p class="muted">Ask a simple money question or choose a guided calculator. See the exact amounts and the math behind every result.</p></div>
@@ -29,7 +30,7 @@
 <form id="guided"><div id="fields"></div><p id="guided-error" class="error" role="alert"></p><div class="actions"><button class="primary" type="submit">Calculate</button><button id="clear" type="button">Clear all</button></div></form></section>
 <section class="card" id="result" tabindex="-1" aria-labelledby="result-title"><h2 id="result-title">Your calculation</h2><div id="output"><p class="muted">Your result will appear here, with exact amounts and a short explanation.</p></div></section>
 </div><div id="status" class="sr-only" role="status" aria-live="polite"></div><noscript><p class="error">JavaScript is required for this offline calculator.</p></noscript>
-<div class="privacy"><span aria-hidden="true">✓</span><div><strong>Your numbers stay on this device.</strong><br>No account, data storage, tracking, AI API or network calculation. Educational illustrations only, not personalised financial advice.</div></div>
+<div class="privacy"><span aria-hidden="true">✓</span><div><strong>Your numbers stay on this device.</strong><br>No account, financial data storage, tracking, AI API or network calculation. Only your appearance preference may be remembered in your browser. Educational illustrations only, not personalised financial advice.</div></div>
 </main><footer><div class="foot-links"><a href="../">MFT website</a><a href="../#planner">Monthly budget planner</a><a href="../user-guide/">User guide</a><a href="../support/">Support</a><a href="../contact/">Contact us</a><a href="../privacy-policy/">Privacy policy</a><a href="../terms-and-conditions/">Terms &amp; conditions</a><a href="../delete-account/">Delete account</a><a href="https://moneyflowtracker.blogspot.com/">Blog</a></div><p>Money Flow Tracker • Neo Products • Educational tool by Nataraja Murthy.</p><p>Want to record spending and follow your budget regularly? <a href="https://play.google.com/store/apps/details?id=com.neo.moneyflowtracker&amp;utm_source=mft_website&amp;utm_medium=organic&amp;utm_campaign=smart_calculator">Get Money Flow Tracker on Google Play</a>.</p></footer>
 <script src="calculator.js"></script><script src="app.js"></script>
 </body></html>
