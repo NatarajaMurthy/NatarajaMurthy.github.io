@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Free offline Money Flow Tracker calculator for bill splits, monthly budgeting, annual bills and savings goals.">
+<title>Free Smart Calculator for Bills, Budgets &amp; Savings | Money Flow Tracker</title>
+<link rel="canonical" href="https://natarajamurthy.github.io/projects/money-flow-tracker/smart-calculator/">
+<link rel="icon" href="../mft_logo.png" type="image/png">
+<meta name="theme-color" content="#0e1410">
+<meta property="og:title" content="Free Smart Calculator | Money Flow Tracker">
+<meta property="og:description" content="Split bills, try a 50/30/20 budget, prepare for annual bills and plan savings with exact amounts.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://natarajamurthy.github.io/projects/money-flow-tracker/smart-calculator/">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to calculator</a>
+<header><a class="wordmark site-home" href="../"><img class="brand-logo" src="../mft_logo.png" width="36" height="36" alt=""><span>Money Flow Tracker</span></a><span class="pill">Free tool · English</span></header>
+<main id="main" tabindex="-1">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../">Money Flow Tracker</a><span aria-hidden="true">/</span><span aria-current="page">Smart Calculator</span></nav>
+<div class="hero"><div class="eyebrow">Free financial education tool</div><h1>Small calculations.<br>Clear money decisions.</h1><p class="muted">Ask a simple money question or choose a guided calculator. See the exact amounts and the math behind every result.</p></div>
+<div class="layout">
+<section class="card ask" aria-labelledby="ask-title"><h2 id="ask-title">Ask in your own words</h2><p class="muted">Recognises four clear question formats, not open-ended financial advice.</p>
+<form id="query-form"><label for="query">What would you like to calculate?</label><div class="query-row"><input id="query" type="text" placeholder="Split ₹2,450 across 3 people" maxlength="200" autocomplete="off" spellcheck="false"><button class="primary" type="submit">Calculate</button></div></form>
+<p class="chips-label">Try an example</p><div class="example-list" id="examples"><button type="button" data-example="Split ₹2,450 across 3 people">Split ₹2,450 across 3</button><button type="button" data-example="50/30/20 budget for ₹30,000">Budget ₹30,000</button><button type="button" data-example="Annual bills ₹57,600">Annual bills ₹57,600</button><button type="button" data-example="Save ₹50,000 at ₹4,000 monthly">Save ₹50,000</button></div><p id="error" class="error" role="alert"></p></section>
+<section class="card" id="guided-section" aria-labelledby="guided-title"><h2 id="guided-title">Split a bill</h2><p id="guided-note" class="muted">Divide a shared bill into exact rupee and paise amounts.</p>
+<label for="mode">Calculator</label><select id="mode"><option value="split">Split a bill</option><option value="budget">50/30/20 budget</option><option value="bills">Future bill set-aside</option><option value="savings">Savings goal</option></select>
+<form id="guided"><div id="fields"></div><p id="guided-error" class="error" role="alert"></p><div class="actions"><button class="primary" type="submit">Calculate</button><button id="clear" type="button">Clear all</button></div></form></section>
+<section class="card" id="result" tabindex="-1" aria-labelledby="result-title"><h2 id="result-title">Your calculation</h2><div id="output"><p class="muted">Your result will appear here, with exact amounts and a short explanation.</p></div></section>
+</div><div id="status" class="sr-only" role="status" aria-live="polite"></div><noscript><p class="error">JavaScript is required for this offline calculator.</p></noscript>
+<div class="privacy"><span aria-hidden="true">✓</span><div><strong>Your numbers stay on this device.</strong><br>No account, data storage, tracking, AI API or network calculation. Educational illustrations only, not personalised financial advice.</div></div>
+</main><footer><div class="foot-links"><a href="../">MFT website</a><a href="../#planner">Monthly budget planner</a><a href="../user-guide/">User guide</a><a href="../support/">Support</a><a href="../contact/">Contact us</a><a href="../privacy-policy/">Privacy policy</a><a href="../terms-and-conditions/">Terms &amp; conditions</a><a href="../delete-account/">Delete account</a><a href="https://moneyflowtracker.blogspot.com/">Blog</a></div><p>Money Flow Tracker • Neo Products • Educational tool by Nataraja Murthy.</p><p>Want to record spending and follow your budget regularly? <a href="https://play.google.com/store/apps/details?id=com.neo.moneyflowtracker&amp;utm_source=mft_website&amp;utm_medium=organic&amp;utm_campaign=smart_calculator">Get Money Flow Tracker on Google Play</a>.</p></footer>
+<script src="calculator.js"></script><script src="app.js"></script>
+</body></html>
