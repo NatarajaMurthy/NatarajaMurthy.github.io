@@ -88,7 +88,7 @@
   const rules=[
     {re:new RegExp('^split\\s+'+A+'\\s+(?:across|among|between)\\s+'+C+'(?:\\s+people)?$','i'),mode:'split',fields:m=>({amount:m[1],people:m[2]})},
     {re:new RegExp('^(?:50/30/20\\s+budget\\s+(?:for\\s+)?|budget\\s+)'+A+'(?:\\s+(?:monthly|income))?$','i'),mode:'budget',fields:m=>({income:m[1]})},
-    {re:new RegExp('^(?:annual\\s+bills?|annual\\s+bill\\s+of)\\s+'+A+'(?:\\s+(?:monthly|per month))?$','i'),mode:'bills',fields:m=>({goal:m[1],months:'12',saved:'0'})},
+    {re:new RegExp('^(?:annual\\s+bills?|annual\\s+bill\\s+of)\\s+'+A+'$','i'),mode:'bills',fields:m=>({goal:m[1],months:'12',saved:'0'})},
     {re:new RegExp('^bill\\s+'+A+'\\s+in\\s+'+C+'\\s+months?(?:\\s+with\\s+'+A+'\\s+saved)?$','i'),mode:'bills',fields:m=>({goal:m[1],months:m[2],saved:m[3]||'0'})},
     {re:new RegExp('^(?:save|savings goal)\\s+'+A+'\\s+(?:at|/|with)\\s+'+A+'\\s+(?:monthly|per month)(?:\\s+with\\s+'+A+'\\s+saved)?$','i'),mode:'savings',fields:m=>({goal:m[1],monthly:m[2],saved:m[3]||'0'})}
   ];
@@ -96,6 +96,8 @@
     if(typeof text!=='string'||text.length>200)fail('Enter a short question (up to 200 characters).');
     const q=text.trim().replace(/\?$/,'').trim();
     if(!q)fail('Enter a question or use the guided calculator below.');
+    if(new RegExp('^(?:annual\\s+bills?|annual\\s+bill\\s+of)\\s+'+A+'\\s+(?:monthly|per\\s+month)$','i').test(q))
+      fail('Enter the total bill amount for the year, e.g. Annual bills ₹57,600, or enter a bill amount and deadline, e.g. Bill ₹57,600 in 12 months.');
     const matches=rules.map(r=>({r,m:r.re.exec(q)})).filter(x=>x.m);
     if(matches.length!==1)fail('I could not identify one complete calculation. Choose a calculator below, or try one of the examples.');
     const {r,m}=matches[0],fields=r.fields(m);
